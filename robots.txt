@@ -1,4 +1,5 @@
-# https://torralbaronnel-source.github.io/ronnel-portfolio/robots.txt
+# https://torralbaronnel-source.github.io/robots.txt
+# Root crawl rules for the whole origin, including /ronnel-portfolio/
 User-agent: *
 Allow: /
 
